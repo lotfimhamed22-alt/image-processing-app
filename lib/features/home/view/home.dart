@@ -1,6 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:image_processing/core/responsive/extentions.dart';
+import 'package:image_processing/process/neighborhood.dart';
+import 'package:image_processing/process/view/Color_image_operation.dart';
+import 'package:image_processing/process/view/edge_detection_screen.dart';
+import 'package:image_processing/process/view/histogram.dart';
+import 'package:image_processing/process/view/morph.dart';
+import 'package:image_processing/process/view/noise_screen.dart';
 import 'package:image_processing/process/view/point_process.dart';
+import 'package:image_processing/process/view/segmentation.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -56,25 +63,93 @@ class Home extends StatelessWidget {
                             );
                           },
                         ),
-                        CustomCard(name: processes[1], onTap: () {}),
+                        CustomCard(
+                          name: processes[1],
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => ColorOperationScreen(),
+                              ),
+                            );
+                          },
+                        ),
                       ],
                     ),
                     Row(
                       children: [
-                        CustomCard(name: processes[2], onTap: () {}),
-                        CustomCard(name: processes[3], onTap: () {}),
+                        CustomCard(
+                          name: processes[2],
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => HistogramScreen(),
+                              ),
+                            );
+                          },
+                        ),
+                        CustomCard(
+                          name: processes[3],
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => NeighborhoodScreen(),
+                              ),
+                            );
+                          },
+                        ),
                       ],
                     ),
                     Row(
                       children: [
-                        CustomCard(name: processes[4], onTap: () {}),
-                        CustomCard(name: processes[5], onTap: () {}),
+                        CustomCard(
+                          name: processes[4],
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => NoiseScreen()),
+                            );
+                          },
+                        ),
+                        CustomCard(
+                          name: processes[5],
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => SegmentationScreen(),
+                              ),
+                            );
+                          },
+                        ),
                       ],
                     ),
                     Row(
                       children: [
-                        CustomCard(name: processes[6], onTap: () {}),
-                        CustomCard(name: processes[7], onTap: () {}),
+                        CustomCard(
+                          name: processes[6],
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => EdgeDetectionScreen(),
+                              ),
+                            );
+                          },
+                        ),
+                        CustomCard(
+                          name: processes[7],
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (_) => MorphologyScreen(),
+                              ),
+                            );
+                          },
+                        ),
                       ],
                     ),
                   ],
