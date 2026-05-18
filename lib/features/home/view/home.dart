@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:image_processing/core/responsive/extentions.dart';
-import 'package:image_processing/process/neighborhood.dart';
-import 'package:image_processing/process/view/Color_image_operation.dart';
-import 'package:image_processing/process/view/edge_detection_screen.dart';
-import 'package:image_processing/process/view/histogram.dart';
-import 'package:image_processing/process/view/morph.dart';
-import 'package:image_processing/process/view/noise_screen.dart';
-import 'package:image_processing/process/view/point_process.dart';
-import 'package:image_processing/process/view/segmentation.dart';
+import 'package:image_processing/features/process/view/neighborhood.dart';
+import 'package:image_processing/features/process/view/Color_image_operation.dart';
+import 'package:image_processing/features/process/view/edge_detection_screen.dart';
+import 'package:image_processing/features/process/view/histogram.dart';
+import 'package:image_processing/features/process/view/morph.dart';
+import 'package:image_processing/features/process/view/noise_screen.dart';
+import 'package:image_processing/features/process/view/point_process.dart';
+import 'package:image_processing/features/process/view/segmentation.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
